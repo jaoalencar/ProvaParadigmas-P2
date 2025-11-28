@@ -19,6 +19,7 @@ O que será impresso?
 
 :x: d) O código não compila.
 
+---
 2 - (2) Sobre a classe ArrayList em Java, assinale a alternativa
 CORRETA:
 
@@ -31,6 +32,7 @@ remover elementos.
 
 :x: d) ArrayList só pode armazenar Strings.
 
+---
 3 - (2) Qual método remove um elemento pelo índice?
 
 :x: a) delete(int index)
@@ -41,6 +43,7 @@ remover elementos.
 
 :x: d) erase(int index)
 
+---
 4 - (4) Crie um ArrayList<Integer> de 1 a 100 e remova todos os
 números ímpares.
 
